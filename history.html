@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+    <link rel="stylesheet" href="history.css">
+</head>
+<body>
+
+    <!-- Left Navbar -->
+    <nav id="sideNavbar" class="side-navbar">
+      <button id="navbarToggle" class="navbar-toggle"><span id="cancel" class="fa"></span></button>
+      <div class="navbar-content">
+        <h2 style="margin-bottom:1rem;">Menu</h2>
+        <ul class="navbar-list">
+          <li><a href="./index.html" id="navRegistration">Registration</a></li>
+          <li><a href="./history.html" id="navHistory">History</a></li>
+        </ul>
+        <div class="theme-section">
+          <label style="font-weight:bold;">Theme:</label>
+          <div class="theme-toggles">
+            <button class="theme-btn" data-theme="black" style="background:#222;color:#fff;">Black</button>
+            <button class="theme-btn" data-theme="blue" style="background:#3b82f6;color:#fff;">Blue</button>
+            <button class="theme-btn" data-theme="red" style="background:#ef4444;color:#fff;">Red</button>
+            <button class="theme-btn" data-theme="green" style="background:#22c55e;color:#fff;">Green</button>
+            <button class="theme-btn" data-theme="white" style="background:#fff;color:#222;border:1px solid #ccc;">White</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+        <main style="margin-left:240px; padding:2rem 1rem;">
+            <h1 style="font-size:2.2rem; font-weight:700; margin-bottom:2rem;">History</h1>
+            <section class="history-section">
+                <h2 style="font-size:1.5rem; font-weight:600; margin-bottom:1rem;">Coach History</h2>
+                <div class="table-responsive">
+                    <table class="history-table" id="coachTable">
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Name</th>
+                                <th>Age</th>
+                                <th>Team</th>
+                                <th>Formation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Coach rows will be inserted here -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="history-section">
+                <h2 style="font-size:1.5rem; font-weight:600; margin-bottom:1rem;">Player History</h2>
+                <div class="table-responsive">
+                    <table class="history-table" id="playerTable">
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Name</th>
+                                <th>Age</th>
+                                <th>Jersey</th>
+                                <th>Position</th>
+                                <th>Team</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Player rows will be inserted here -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <script src="script.js"></script>
+</body>
+</html>
